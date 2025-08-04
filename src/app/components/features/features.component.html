@@ -1,0 +1,36 @@
+<section class="mt-40 container mx-auto px-4 mb-10">
+  <div
+    class="space-y-5 flex flex-col justify-center items-center lg:items-start"
+  >
+    <div
+      class="w-32 h-[2px] bg-gray700 flex justify-center lg:justify-start"
+    ></div>
+
+    <h2 class="font-semibold text-3xl md:text-5xl text-center lg:text-left">
+      We’re different
+    </h2>
+  </div>
+  <ul class="grid grid-rows-1 md:grid-cols-3 mt-10 gap-10">
+    @for (item of features; track item.id) {
+    <li
+      class="bg-gray50 p-2 shadow space-y-3 flex flex-col justify-center items-center lg:items-start"
+    >
+      <img [src]="item.imagePath" alt="" />
+      <h3 class="font-semibold text-2xl">{{ item.title }}</h3>
+      <p class="text-center lg:text-left">{{ item.description }}</p>
+    </li>
+    }
+  </ul>
+</section>
+
+<section class="bg-blue950 px-4 py-10">
+  <div class="flex flex-col lg:flex-row justify-around items-center gap-10">
+    <h1
+      class="font-black text-3xl lg:text-5xl text-white text-center lg:text-left"
+    >
+      Find out more <br />
+      about how we work
+    </h1>
+    <button button title="How we work" variant="light"></button>
+  </div>
+</section>

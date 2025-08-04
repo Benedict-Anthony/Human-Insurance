@@ -1,0 +1,71 @@
+<footer class="container mx-auto px-4 mt-10 pb-10">
+  <section class="py-5">
+    <div class="flex justify-between">
+      <img src="images/logo.svg" />
+      <ul class="flex justify-between items-center gap-5">
+        @for (item of
+        ["facebook.svg","instagram.svg","pinterest.svg","twitter.svg"]; track
+        $index) {
+        <li class="cursor-pointer">
+          <img [src]="'/images/icon-' + item" alt="" />
+        </li>
+        }
+      </ul>
+    </div>
+    <div class="h-[1px] w-full bg-gray700 mt-6 opacity-80"></div>
+  </section>
+  <div
+    class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 space-y-7 justify-start items-start"
+  >
+    <div
+      class="flex justify-center flex-col lg:flex-start items-center lg:items-start"
+    >
+      <h3 class="text-base text-gray700 font-semibold">Our company</h3>
+      <ul
+        class="space-y-3 mt-4 flex justify-center flex-col lg:flex-start items-center lg:items-start"
+      >
+        @for (item of [" How we work"," Why Insure?"," View plans"," Reviews"];
+        track $index) {
+        <li class="cursor-pointer font-semibold hover:underline">{{ item }}</li>
+        }
+      </ul>
+    </div>
+    <div
+      class="flex justify-center flex-col lg:flex-start items-center lg:items-start"
+    >
+      <h3 class="text-base text-gray700 font-semibold">Help me</h3>
+      <ul
+        class="space-y-3 mt-4 flex justify-center flex-col lg:flex-start items-center lg:items-start"
+      >
+        @for (item of ["FAQ ","Terms of use ","Privacy policy "," Cookies"];
+        track $index) {
+        <li class="cursor-pointer font-semibold hover:underline">{{ item }}</li>
+        }
+      </ul>
+    </div>
+    <div
+      class="flex justify-center flex-col lg:flex-start items-center lg:items-start"
+    >
+      <h3 class="text-base text-gray700 font-semibold">Contact</h3>
+      <ul
+        class="space-y-3 mt-4 flex justify-center flex-col lg:flex-start items-center lg:items-start"
+      >
+        @for (item of ["Sales"," Support"," Live chat"]; track $index) {
+        <li class="cursor-pointer font-semibold hover:underline">{{ item }}</li>
+        }
+      </ul>
+    </div>
+    <div
+      class="flex justify-center flex-col lg:flex-start items-center lg:items-start"
+    >
+      <h3 class="text-base text-gray700 font-semibold">Others</h3>
+      <ul
+        class="space-y-3 mt-4 flex justify-center flex-col lg:flex-start items-center lg:items-start"
+      >
+        @for (item of ["Careers","Press","Licenses"]; track $index) {
+        <li class="cursor-pointer font-semibold hover:underline">{{ item }}</li>
+        }
+      </ul>
+    </div>
+  </div>
+</footer>

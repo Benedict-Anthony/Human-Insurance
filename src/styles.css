@@ -1,1 +1,11 @@
 /* You can add global styles to this file, and also import other style files */
+
+@import "tailwindcss";
+@theme {
+  --color-blue950: hsl(256, 26%, 20%);
+  --color-blue500: hsl(216, 30%, 68%);
+  --color-gray950: hsl(270, 9%, 17%);
+  --color-gray700: hsl(273, 4%, 51%);
+  --color-gray50: hsl(0, 0%, 98%);
+}
+

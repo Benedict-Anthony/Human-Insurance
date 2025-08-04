@@ -1,0 +1,17 @@
+<header class="container px-3 mx-auto py-5 flex justify-between items-center">
+  <div class="">
+    <img src="images/logo.svg" alt="" />
+  </div>
+
+  <div class="md:flex justify-end items-center w-full gap-10 hidden">
+    <ul class="flex justify-between items-center space-x-7">
+      @for (item of ['How we work',"Blog","Account",]; track $index) {
+      <li>
+        <a class="text-base cursor-pointer">{{ item }}</a>
+      </li>
+      }
+    </ul>
+
+    <button button title="View plans"></button>
+  </div>
+</header>
